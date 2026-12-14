@@ -1,10 +1,9 @@
 import random
 
-number = random.randint(1, 10)
+number = random.randint(1, 100)
 tries = 0
 
-print("I'm thinking of a number from 1 to 5
-.")
+print("I'm thinking of a number from 1 to 100.")
 
 while True:
     guess = int(input("Your guess: "))
